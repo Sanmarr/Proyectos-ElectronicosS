@@ -1,0 +1,337 @@
+Las pruebas FAT
+
+ 	A.	
+Puede mirar todo tipo de aspectos del diseño, pero sólo se realizan UNA vez para una dada configuración
+
+ 	B.	
+Todas son correctas-
+
+ 	C.	
+Las realiza el fabricante
+
+ 	D.	
+Se realizan antes de fabricar la primera unidad
+
+
+Se desea diseñar un reproductor MP3 para un cliente particular. El cliente le indica que desea que el reproductor “dure como mínimo 10 horas reproduciendo música a máximo volumen”. Este requerimiento:
+
+ 	A.	
+Es necesario determinar el tamaño de la batería interna (en Ah o similar) antes de escribir la especificación.
+
+ 	B.	
+Es necesario determinar qué implica “máximo volumen” (en dBs o similar) antes de escribir la especificación.-
+
+ 	C.	
+Se traduce directamente como especificación.
+
+ 	D.	
+Ninguna es correcta
+
+ 	E.	
+Es necesario determinar el tamaño de la batería interna (en Ah o similar) y lo que implica “máximo volumen” (en dBs o similar) antes de escribir la especificación.
+
+Un sistema con arquitectura distribuida:
+
+ 	A.	
+No es escalable
+
+ 	B.	
+Ninguna es correcta
+
+ 	C.	
+Puede resultar muy difícil en términos de sincronización-
+
+ 	D.	
+No puede tener muchos centros
+
+Un sistema con arquitectura distribuida:
+
+
+ 	A.	
+No es escalable
+
+ 	B.	
+Ninguna es correcta
+
+ 	C.	
+Puede resultar muy difícil en términos de sincronización-
+
+ 	D.	
+No puede tener muchos centros
+
+
+Considere el formato de contratos de tipo técnico:
+
+ 	A.	
+Los requerimientos son una forma de contrato de venta
+
+ 	B.	
+Los requerimientos son una forma de contrato de compra
+
+ 	C.	
+Los requerimientos son una forma de contrato de venta, y las especificaciones de diseño de compra
+
+ 	D.	
+Ninguna es correcta-
+
+Una matriz de trazabilidad en requerimientos y especificaciones vincula:
+
+ 	A.	
+Requerimientos, especificaciones, tests y sus resultados para cada unidad producida con número de serie
+
+ 	B.	
+Requerimientos y especificaciones
+
+ 	C.	
+Requerimientos, especificaciones, tests y sus resultados. Para individualizar unidades se utiliza otro tipo de matriz de trazabilidad.-
+
+ 	D.	
+Requerimientos y especificaciones para cada unidad producida con número de serie
+
+
+Se desea diseñar un reproductor MP3 para un cliente particular. Este cliente no especificó la potencia que debe consumir.
+
+ 		
+Si el cliente se enoja con el diseño porque consume demasiado, es que era un requerimiento, y el diseñador debe pagar por el error con un rediseño.
+
+ 		
+Si el cliente no lo especificó, no se considera en el diseño. Si no le gusta el resultado, será su problema: el cliente firma los requerimientos y si quedan cosas afuera, es su culpa por no decir lo que quiere.
+
+ 		
+Ninguna es correcta
+
+ 		
+Aún si el cliente no lo dijo, hay que asumir lo que probablemente requiere para evitar sorpresas luego.-
+
+Considere el caso de la obra del “Paseo del Bajo” (corredor para circulación de automóviles y camiones de 7 Km que une Autopista Illia y Autopista Buenos Aires-La Plata con un re-trazado de toda la zona vial y peatonal, y cuyas obras se vieron en los alrededores del ITBA). Para su realización, el gobierno llamó a licitación y contrató los servicios de una constructora para realizar y mantener la obra. Para dicho proyecto de ingeniería considere la diferencia entre comprador, usuario y cliente:
+
+ 	A.	
+Los ciudadanos y el gobierno son clientes. 
+El comprador es el gobierno
+Los usuarios son los conductores de vehículos.
+
+
+
+ 	B.	
+El cliente es el gobierno.
+Los compradores son los conductores de vehículos (a través de peajes)
+Los usuarios son los conductores de vehículos
+
+
+
+ 	C.	
+Los ciudadanos y el gobierno son clientes
+Los compradores son los ciudadanos (a través de impuestos)
+Los usuarios son todos los ciudadanos
+
+
+
+ 	D.	
+El cliente es el gobierno. 
+Los compradores son los ciudadanos (a través de impuestos)
+Los usuarios son todos los ciudadanos-
+
+Scrum es un marco de desarrollo ágil en el cuál:
+
+ 	A.	
+Ninguna es correcta-
+
+ 	B.	
+Se deben utilizar procesos de calidad que aprovechen el conocimiento de las personas
+
+ 	C.	
+Se realizan todas las etapas en cascada
+
+ 	D.	
+Se realizan desarrollos incrementales basados en la planificación completa del producto
+
+
+Un set de requerimientos de un reproductor MP3 (por ejemplo un iPod) indica como requerimiento el tipo de conector que se debe utilizar para la carga, el pinout del mismo y las tolerancias de las dimensiones mecánicas del conector. Este requerimiento :
+
+ 	A.	
+No es correcto: la interfaz es interna y debe ser especificada en el diseño
+
+ 	B.	
+Ninguna es correcta
+
+ 	C.	
+Es correcto: el conector es una interfaz del sistema hacia el cliente y por ende debe estar completamente definido-
+
+ 	D.	
+Sólo es correcto si el fabricante no incluye el cargador. En caso contrario, se trata de una interfaz interna y no debe figurar en los requerimientos
+
+
+Un sistema con arquitectura centralizada
+
+ 	A.	
+Todas son correctas
+
+ 	B.	
+Es fácil para hacer ingeniería concurrente
+
+ 	C.	
+Si bien tiene un centro principal, puede tener otros centros menores
+
+ 	D.	
+Pone enormes demandas en el centro de control-
+
+En un proyecto con poco presupuesto se tienen dificultades para validar un requerimiento particularmente complejo del cliente.
+
+ 	A.	
+El error es del cliente por definir requerimientos tan complejos y esperar que se cumplan con tan poco presupuesto
+
+ 	B.	
+El error es del equipo de ingeniería, por aceptar un requerimiento tan complejo con tan poco presupuesto
+
+ 	C.	
+El error es del equipo de ingeniería, por no hacer la evaluación de factibilidades de acuerdo con el modelo V de ingeniería concurrente.-
+
+ 	D.	
+No hay error. Es común que no todo funcione bien.
+
+Un prototipo:
+
+ 	A.	
+No tiene otra utilidad que la de hacer pruebas de validación de concepto
+
+ 	B.	
+Debe pasar por pruebas SAT para ser aceptado.
+
+ 	C.	
+Debe pasar por pruebas FAT  para ser aceptado.
+
+ 	D.	
+Ninguna es correcta-
+
+
+Las pruebas de regresión
+
+ 	A.	
+Ninguna es correcta
+
+ 	B.	
+Se hacen únicamente en Software
+
+ 	C.	
+Se deben realizar en todos los módulos
+
+ 	D.	
+Apuntan a re-validar parámetros que puedan haber cambiado cuando se cambia un módulo o sub-módulo de un sistema ya validado-
+
+
+Para poder realizar el test de un sensor se puede utilizar como parámetro de comparación:
+
+ 	A.	
+Se puede tanto con una fuente conocida como con un sensor constante
+
+ 	B.	
+Se puede tanto con una fuente conocida como con un sensor calibrado-
+
+ 	C.	
+Únicamente se puede con una fuente conocida
+
+ 	D.	
+Únicamente se puede con un sensor calibrado
+
+El test de Ground Bonding
+
+ 	A.	
+Verifica corrientes de pérdida de tierra
+
+ 	B.	
+Verifica la aislación entre la tierra y los puntos de altas tensiones
+
+ 	C.	
+Es una prueba destructiva
+
+ 	D.	
+Verifica la capacidad de la tierra de absorber corriente-
+
+Una descripción adecuada de test puede NO incluir:
+
+ 		
+Postcondiciones-
+
+ 		
+Criterio de aceptación
+
+ 		
+Identificador (ID)
+
+ 		
+Banco de pruebas a utilizar
+
+Cuando se habla del setup en un plan de pruebas:
+
+ 	A.	
+No siempre es necesario especificarlo
+
+ 	B.	
+Se está hablando del banco de pruebas, son sinónimos
+
+ 	C.	
+Se refiere exclusivamente a la configuración de software del instrumental que se utilice
+
+ 	D.	
+Sirve para describir las condiciones de las pruebas, como por ejemplo el largo de los cables que se deben utilizar, o la necesidad de que haya una conexión a una alimentación particular, internet, etc.-
+
+Las pruebas SAT
+
+ 	A.	
+Ninguna es correcta
+
+ 	B.	
+Es una prueba de validación realizada por el cliente-
+
+ 	C.	
+Verifican siempre todas las especificaciones en su totalidad
+
+ 	D.	
+La S es de "Simplified"
+
+
+La integración
+
+ 	A.	
+Se debe comenzar a pensar en el momento en el que se comienza a implementar el sistema, y no esperar a que este ya esté implementado-
+
+ 	B.	
+Es un sinónimo de hacer muchos tests
+
+ 	C.	
+Se debe hacer bottom up, porque hay que resolver primero los problemas a nivel sub-módulo antes de intentar juntarlos en módulos, y sólo cuando los sub-móulos anden tiene sentido avanzar hacia el módulo (y así sucesivamente hasta llegar al nivel de sistema)
+
+ 	D.	
+Se debe hacer top down, porque hay que tener una mirada general del sistema antes de focalizarse en los detalles, y es mejor primero juntar todos los módulos 
+para ver si realmente falla algo.
+
+
+Las pruebas de seguridad
+
+ 	A.	
+Sólo se realizan cuando hay potencial riesgo eléctrico.
+
+ 	B.	
+Verifican la aislación de los dieléctricos, las pérdidas de tierra y la capacidad del sistema de tolerar una descarga eléctrica
+
+ 	C.	
+Todas son correctas-
+
+
+
+ 	D.	
+Cuando no son destructivas se deben realizar en todas las unidades
+
+Las pruebas FAT
+
+ 	A.	
+Puede mirar todo tipo de aspectos del diseño, pero sólo se realizan UNA vez para una dada configuración
+
+ 	B.	
+Todas son correctas-
+
+ 	C.	
+Las realiza el fabricante
+
+ 	D.	
+Se realizan antes de fabricar la primera unidad
